@@ -1,1 +1,0 @@
-Raw dataset used by the notebook: `Sample - Superstore.csv` (Kaggle Sample Superstore). The file is read with `encoding='windows-1252'`. Orders span 2014-01-03 to 2017-12-30. The supplied CSV is included unchanged.
