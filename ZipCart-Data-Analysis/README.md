@@ -80,7 +80,7 @@ customers (1) ───────< orders >─────── (1) products
 **Data types note:** The data types shown above are the types read from the CSV files by Pandas. Date/time and numeric columns should be explicitly converted during analysis; CSV storage itself does not enforce database types.
 
 
-## 1. Analytical workflow
+## 3. Analytical workflow
 
 ### Phase 1 — Data understanding and quality checks
 
@@ -125,7 +125,7 @@ Four chart images extracted from the supplied case-study report are stored in [`
 
 ---
 
-## 2. Key findings and business interpretation
+## 4. Key findings and business interpretation
 
 ### Finding 1 — Revenue is growing, but growth is driven by customer acquisition
 
@@ -263,7 +263,7 @@ High and VIP customers together represent **20.6% of active customers** but cont
 
 ---
 
-## 3. Recommendations and action plan
+## 5. Recommendations and action plan
 
 The recommendations below are prioritised by business relevance. Each includes the evidence, proposed owner, measurement approach and limitations.
 
@@ -327,7 +327,7 @@ The recommendations below are prioritised by business relevance. Each includes t
 
 ---
 
-## 4. Further opportunities identified
+## 6. Further opportunities identified
 
 These are additional investigations, separate from the three primary recommendations:
 
@@ -337,7 +337,7 @@ These are additional investigations, separate from the three primary recommendat
 
 ---
 
-## 5. Data limitations and interpretation guardrails
+## 7. Data limitations and interpretation guardrails
 
 - **Revenue is not profit:** Cost, margin and fulfilment expense are not available.
 - **Returns:** Returned orders remain in revenue because refund amounts are absent.
@@ -349,7 +349,7 @@ These are additional investigations, separate from the three primary recommendat
 
 ---
 
-## 6. Repository contents
+## 8. Repository contents
 
 ```text
 ZipCart-Data-Analysis/
@@ -384,7 +384,7 @@ Open `notebooks/Zipcart_Code_Only.ipynb` to review the question-and-code workflo
 
 ---
 
-## 7. Project takeaway
+## 9. Project takeaway
 
 The central business message is that **ZipCart is growing, but its next stage of growth depends on improving customer value and operational consistency—not only acquiring more customers.**
 
