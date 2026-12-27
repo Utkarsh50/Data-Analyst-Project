@@ -1,0 +1,151 @@
+product_id,product_name,category,mrp
+P001,Toned Milk 1L,Dairy,54.0
+P002,Full Cream Milk 1L,Dairy,68.0
+P003,Curd 400g,Dairy,45.0
+P004,Paneer 200g,Dairy,90.0
+P005,Butter 100g,Dairy,58.0
+P006,Cheese Slices 200g,Dairy,140.0
+P007,Greek Yogurt 400g,Dairy,110.0
+P008,Buttermilk 500ml,Dairy,30.0
+P009,Ghee 500ml,Dairy,340.0
+P010,Fresh Cream 200ml,Dairy,65.0
+P011,Flavoured Milk 200ml,Dairy,35.0
+P012,Lassi 200ml,Dairy,25.0
+P013,Mozzarella 200g,Dairy,160.0
+P014,Skimmed Milk 1L,Dairy,52.0
+P015,Probiotic Curd 400g,Dairy,55.0
+P016,Khoa 200g,Dairy,120.0
+P017,Milk Powder 500g,Dairy,260.0
+P018,Cottage Cheese 400g,Dairy,180.0
+P019,Double Toned Milk 500ml,Dairy,30.0
+P020,Banana 1 dozen,Fruits & Vegetables,60.0
+P021,Apple 1kg,Fruits & Vegetables,180.0
+P022,Onion 1kg,Fruits & Vegetables,40.0
+P023,Tomato 1kg,Fruits & Vegetables,35.0
+P024,Potato 1kg,Fruits & Vegetables,38.0
+P025,Spinach 250g,Fruits & Vegetables,30.0
+P026,Carrot 500g,Fruits & Vegetables,35.0
+P027,Cucumber 500g,Fruits & Vegetables,30.0
+P028,Mango 1kg,Fruits & Vegetables,150.0
+P029,Grapes 500g,Fruits & Vegetables,90.0
+P030,Coriander 100g,Fruits & Vegetables,15.0
+P031,Green Chilli 100g,Fruits & Vegetables,10.0
+P032,Lemon 250g,Fruits & Vegetables,30.0
+P033,Capsicum 500g,Fruits & Vegetables,70.0
+P034,Papaya 1pc,Fruits & Vegetables,55.0
+P035,Watermelon 1pc,Fruits & Vegetables,80.0
+P036,Ginger 200g,Fruits & Vegetables,40.0
+P037,Garlic 200g,Fruits & Vegetables,45.0
+P038,Cauliflower 1pc,Fruits & Vegetables,45.0
+P039,Orange 1kg,Fruits & Vegetables,120.0
+P040,Pomegranate 500g,Fruits & Vegetables,140.0
+P041,Potato Chips 100g,Snacks,50.0
+P042,Salted Peanuts 200g,Snacks,70.0
+P043,Namkeen Mix 400g,Snacks,110.0
+P044,Cream Biscuits 150g,Snacks,30.0
+P045,Digestive Biscuits 250g,Snacks,85.0
+P046,Nachos 150g,Snacks,60.0
+P047,Popcorn 90g,Snacks,40.0
+P048,Roasted Makhana 100g,Snacks,130.0
+P049,Cookies 200g,Snacks,95.0
+P050,Chocolate Bar 50g,Snacks,45.0
+P051,Trail Mix 200g,Snacks,220.0
+P052,Khakhra 200g,Snacks,90.0
+P053,Rusk 300g,Snacks,60.0
+P054,Wafers 75g,Snacks,20.0
+P055,Protein Bar 60g,Snacks,75.0
+P056,Masala Peanuts 150g,Snacks,50.0
+P057,Banana Chips 200g,Snacks,85.0
+P058,Granola 400g,Snacks,330.0
+P059,Dark Chocolate 100g,Snacks,180.0
+P060,Cola 750ml,Beverages,40.0
+P061,Orange Juice 1L,Beverages,120.0
+P062,Mineral Water 1L,Beverages,20.0
+P063,Green Tea 25 bags,Beverages,170.0
+P064,Instant Coffee 100g,Beverages,290.0
+P065,Tea Leaves 500g,Beverages,280.0
+P066,Energy Drink 250ml,Beverages,125.0
+P067,Coconut Water 200ml,Beverages,40.0
+P068,Lemon Soda 600ml,Beverages,40.0
+P069,Cold Coffee 180ml,Beverages,45.0
+P070,Mango Drink 600ml,Beverages,35.0
+P071,Soda Water 750ml,Beverages,25.0
+P072,Iced Tea 300ml,Beverages,40.0
+P073,Filter Coffee 200g,Beverages,160.0
+P074,Health Drink Mix 500g,Beverages,260.0
+P075,Sparkling Water 300ml,Beverages,60.0
+P076,Kombucha 250ml,Beverages,150.0
+P077,Apple Juice 1L,Beverages,140.0
+P078,White Bread 400g,Bakery,45.0
+P079,Brown Bread 400g,Bakery,55.0
+P080,Multigrain Bread 400g,Bakery,65.0
+P081,Pav 6pc,Bakery,40.0
+P082,Burger Buns 4pc,Bakery,50.0
+P083,Croissant 2pc,Bakery,120.0
+P084,Muffin 2pc,Bakery,90.0
+P085,Plum Cake 300g,Bakery,160.0
+P086,Garlic Bread 200g,Bakery,99.0
+P087,Sourdough 400g,Bakery,180.0
+P088,Pizza Base 2pc,Bakery,60.0
+P089,Cupcakes 4pc,Bakery,140.0
+P090,Brownie 2pc,Bakery,110.0
+P091,Bagel 2pc,Bakery,110.0
+P092,Tea Cake 250g,Bakery,85.0
+P093,Donut 2pc,Bakery,90.0
+P094,Banana Bread 300g,Bakery,150.0
+P095,Shampoo 340ml,Personal Care,399.0
+P096,Body Wash 250ml,Personal Care,245.0
+P097,Toothpaste 150g,Personal Care,115.0
+P098,Face Wash 100ml,Personal Care,210.0
+P099,Hand Wash 200ml,Personal Care,99.0
+P100,Deodorant 150ml,Personal Care,230.0
+P101,Moisturiser 200ml,Personal Care,349.0
+P102,Sunscreen 50ml,Personal Care,499.0
+P103,Hair Oil 300ml,Personal Care,175.0
+P104,Shaving Gel 200ml,Personal Care,260.0
+P105,Lip Balm 4.5g,Personal Care,90.0
+P106,Soap Pack of 4,Personal Care,150.0
+P107,Conditioner 180ml,Personal Care,299.0
+P108,Talc 300g,Personal Care,160.0
+P109,Sanitary Pads 20pc,Personal Care,330.0
+P110,Toothbrush 2pc,Personal Care,80.0
+P111,Face Serum 30ml,Personal Care,649.0
+P112,Hair Gel 100ml,Personal Care,180.0
+P113,Dishwash Liquid 750ml,Household,175.0
+P114,Detergent 1kg,Household,210.0
+P115,Floor Cleaner 1L,Household,199.0
+P116,Toilet Cleaner 500ml,Household,120.0
+P117,Garbage Bags 30pc,Household,130.0
+P118,Kitchen Towels 2 rolls,Household,140.0
+P119,Toilet Paper 4 rolls,Household,190.0
+P120,Aluminium Foil 9m,Household,95.0
+P121,Glass Cleaner 500ml,Household,110.0
+P122,Mosquito Repellent,Household,85.0
+P123,Scrub Pad 3pc,Household,60.0
+P124,Fabric Softener 800ml,Household,230.0
+P125,Air Freshener 220ml,Household,210.0
+P126,Cling Wrap 30m,Household,120.0
+P127,Paper Napkins 100pc,Household,50.0
+P128,Dish Sponge 3pc,Household,65.0
+P129,Liquid Detergent 1L,Household,260.0
+P130,Bleach 500ml,Household,70.0
+P131,Frozen Peas 500g,Frozen Foods,110.0
+P132,Frozen Corn 500g,Frozen Foods,120.0
+P133,French Fries 400g,Frozen Foods,160.0
+P134,Veg Nuggets 400g,Frozen Foods,230.0
+P135,Ice Cream Tub 700ml,Frozen Foods,290.0
+P136,Frozen Paratha 5pc,Frozen Foods,120.0
+P137,Chicken Nuggets 400g,Frozen Foods,320.0
+P138,Frozen Momos 12pc,Frozen Foods,220.0
+P139,Ice Cream Cone 4pc,Frozen Foods,140.0
+P140,Frozen Pizza 1pc,Frozen Foods,310.0
+P141,Fish Fingers 300g,Frozen Foods,299.0
+P142,Frozen Samosa 10pc,Frozen Foods,199.0
+P143,Kulfi 4pc,Frozen Foods,160.0
+P144,Frozen Mixed Veg 500g,Frozen Foods,130.0
+P145,Aloo Tikki 8pc,Frozen Foods,180.0
+P146,Frozen Spring Rolls 10pc,Frozen Foods,240.0
+P147,Seekh Kebab 300g,Frozen Foods,380.0
+P148,Frozen Berries 300g,Frozen Foods,420.0
+P149,Frozen Dumplings 10pc,Frozen Foods,260.0
+P150,Sorbet 500ml,Frozen Foods,280.0
